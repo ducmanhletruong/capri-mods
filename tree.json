@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "53752e6900e283363eb25837b86e1f10cf289abc",
+  "commit": "1ffd87c100bf6c0906b2e815d247d3deabd92617",
   "tree": [
     {"path": "mods/MK001-dice-roller/MK001-dice-roller.capri-code", "type": "blob", "sha": "d2fc7cd88cfa7b85789e78741371f7191735bc9f", "size": 249409},
     {"path": "mods/MK001-dice-roller/README.md", "type": "blob", "sha": "aefd508a141369224a2388269f57346f63222ca9", "size": 1996},
@@ -146,6 +146,9 @@
     {"path": "mods/galaxy/README.md", "type": "blob", "sha": "11d3ba67e915874ca734c3211181f2a51d2ad5c6", "size": 723},
     {"path": "mods/galaxy/galaxy.capri-skin", "type": "blob", "sha": "394e8fc597ed56e81dfb4a5aba79c0d80d5974b8", "size": 9202610},
     {"path": "mods/galaxy/preview.png", "type": "blob", "sha": "60a5ae6ad0733fcdd37d011e4105f7a0842e425b", "size": 893178},
+    {"path": "mods/game-reactions-capri/README.md", "type": "blob", "sha": "34591024f015fcfc67f1d21d475d66d60b1e0400", "size": 1812},
+    {"path": "mods/game-reactions-capri/game-reactions-capri.capri-code", "type": "blob", "sha": "56688bb3beb8de269192670ab6273858b2371993", "size": 78055},
+    {"path": "mods/game-reactions-capri/preview.png", "type": "blob", "sha": "eb421d503150c98ba5abda2455f270f7bd4a1104", "size": 1439390},
     {"path": "mods/gaming-coach/README.md", "type": "blob", "sha": "f7dcc863a14346d4d6fe9a16c6d85fbb4a4dc203", "size": 819},
     {"path": "mods/gaming-coach/gaming-coach.capri-code", "type": "blob", "sha": "8b4b47f5b52a54102fe6205b156bb45f267fc402", "size": 11473},
     {"path": "mods/gaming-coach/preview.png", "type": "blob", "sha": "41cf2e7280008676bd5c9ccdd7918cf99de9cc88", "size": 23579},
